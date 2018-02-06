@@ -19,7 +19,7 @@ Then clone my prepeared repository for kinzie by next command:
 ```
 git clone https://github.com/PRIHLOP/motorola-kernel.git -b nougat-7.0.0-release-kinzie motorola/kernel
 ```
-When if all previous steps complited you have to create a file make.sh and put in it next code:
+When if all previous steps complited you have to create a file **make.sh** and put in it next code:
 ```
 #!/bin/bash
 my_top_dir=$PWD
@@ -42,10 +42,10 @@ Save the file and give it rights to execution by command:
 ```
 chmod 0755 make.sh
 ```
-Now you can try compile kernel by executing command:
+Now you can try to compile kernel by executing command:
 ```
 ./make.sh
 ```
-The process takes lot of time, you can go drink a cup of coffe :)
+The process takes lot of time, you can go to drink a cup of coffe :)
 
-After end of process you can find compiled kernel in directory ./out/target/product/generic/obj/kernel/arch/arm64/boot/
+After end of process you can find compiled kernel in directory **./out/target/product/generic/obj/kernel/arch/arm64/boot/**
