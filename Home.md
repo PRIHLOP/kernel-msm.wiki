@@ -9,7 +9,7 @@ For example:
 ```
 git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/
 ```
-Thecond, clone official Motorola repositories with command:
+Second, clone official Motorola repositories with command:
 ```
 git clone https://github.com/MotorolaMobilityLLC/kernel-msm.git -b nougat-7.0.0-release-kinzie kernel
 ```
@@ -46,6 +46,6 @@ Now you can try compile kernel by executing command:
 ```
 ./make.sh
 ```
-The process takes lot of time, you can go drink cup of coffe :)
+The process takes lot of time, you can go drink a cup of coffe :)
 
 After end of process you can find compiled kernel in directory ./out/target/product/generic/obj/kernel/arch/arm64/boot/
